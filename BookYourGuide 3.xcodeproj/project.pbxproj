@@ -1,0 +1,615 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		F20488502A0A3FD1005892C9 /* BookYourGuideApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F204884F2A0A3FD1005892C9 /* BookYourGuideApp.swift */; };
+		F20488522A0A3FD1005892C9 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20488512A0A3FD1005892C9 /* ContentView.swift */; };
+		F20488542A0A3FD3005892C9 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F20488532A0A3FD3005892C9 /* Assets.xcassets */; };
+		F20488572A0A3FD3005892C9 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F20488562A0A3FD3005892C9 /* Preview Assets.xcassets */; };
+		F204885E2A0A3FFD005892C9 /* AuthenticationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F204885D2A0A3FFD005892C9 /* AuthenticationManager.swift */; };
+		F20488602A0A402E005892C9 /* AuthenticationWithAppleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F204885F2A0A402E005892C9 /* AuthenticationWithAppleView.swift */; };
+		F204A9F42A114ABA0053C5C9 /* Settings.swift in Sources */ = {isa = PBXBuildFile; fileRef = F204A9F32A114ABA0053C5C9 /* Settings.swift */; };
+		F204A9F72A114F840053C5C9 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F204A9F62A114F840053C5C9 /* ProfileView.swift */; };
+		F204A9F92A1153BC0053C5C9 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F204A9F82A1153BC0053C5C9 /* RootView.swift */; };
+		F204A9FB2A115EA50053C5C9 /* SignInAppleHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = F204A9FA2A115EA50053C5C9 /* SignInAppleHelper.swift */; };
+		F204A9FF2A13727F0053C5C9 /* AddTour.swift in Sources */ = {isa = PBXBuildFile; fileRef = F204A9FE2A13727F0053C5C9 /* AddTour.swift */; };
+		F204AA022A1387C00053C5C9 /* Users.swift in Sources */ = {isa = PBXBuildFile; fileRef = F204AA012A1387C00053C5C9 /* Users.swift */; };
+		F204AA052A14DEA90053C5C9 /* toursView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F204AA042A14DEA90053C5C9 /* toursView.swift */; };
+		F235C6232A19EC6C00042861 /* TourDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F235C6222A19EC6C00042861 /* TourDetailView.swift */; };
+		F235C6252A1A81E700042861 /* MainPage2.swift in Sources */ = {isa = PBXBuildFile; fileRef = F235C6242A1A81E700042861 /* MainPage2.swift */; };
+		F23695F62A1C85B9005F6FEB /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = F23695F52A1C85B9005F6FEB /* FirebaseAuth */; };
+		F23695F82A1C85B9005F6FEB /* FirebaseAuthCombine-Community in Frameworks */ = {isa = PBXBuildFile; productRef = F23695F72A1C85B9005F6FEB /* FirebaseAuthCombine-Community */; };
+		F23695FA2A1C85B9005F6FEB /* FirebaseCrashlytics in Frameworks */ = {isa = PBXBuildFile; productRef = F23695F92A1C85B9005F6FEB /* FirebaseCrashlytics */; };
+		F23695FC2A1C85B9005F6FEB /* FirebaseDatabase in Frameworks */ = {isa = PBXBuildFile; productRef = F23695FB2A1C85B9005F6FEB /* FirebaseDatabase */; };
+		F23695FE2A1C85B9005F6FEB /* FirebaseDatabaseSwift in Frameworks */ = {isa = PBXBuildFile; productRef = F23695FD2A1C85B9005F6FEB /* FirebaseDatabaseSwift */; };
+		F23696002A1C85B9005F6FEB /* FirebaseDynamicLinks in Frameworks */ = {isa = PBXBuildFile; productRef = F23695FF2A1C85B9005F6FEB /* FirebaseDynamicLinks */; };
+		F23696022A1C85B9005F6FEB /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = F23696012A1C85B9005F6FEB /* FirebaseFirestore */; };
+		F23696042A1C85B9005F6FEB /* FirebaseFirestoreCombine-Community in Frameworks */ = {isa = PBXBuildFile; productRef = F23696032A1C85B9005F6FEB /* FirebaseFirestoreCombine-Community */; };
+		F23696062A1C85B9005F6FEB /* FirebaseFirestoreSwift in Frameworks */ = {isa = PBXBuildFile; productRef = F23696052A1C85B9005F6FEB /* FirebaseFirestoreSwift */; };
+		F23696082A1C85E0005F6FEB /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = F23696072A1C85E0005F6FEB /* FirebaseStorage */; };
+		F267E2DE2A2DEB7200722E51 /* Mainpage1.swift in Sources */ = {isa = PBXBuildFile; fileRef = F267E2DD2A2DEB7200722E51 /* Mainpage1.swift */; };
+		F267E2E02A2E740D00722E51 /* UserViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F267E2DF2A2E740D00722E51 /* UserViewModel.swift */; };
+		F27295302A1CA0850041E740 /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = F272952F2A1CA0850041E740 /* User.swift */; };
+		F2BBE8CC2A33E11E000C3F76 /* TourGuideRegistrationForm.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2BBE8CB2A33E11E000C3F76 /* TourGuideRegistrationForm.swift */; };
+		F2BBE8CE2A33E27C000C3F76 /* TourGuideProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2BBE8CD2A33E27C000C3F76 /* TourGuideProfile.swift */; };
+		F2BBE8D02A34AB4D000C3F76 /* TourGuide.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2BBE8CF2A34AB4D000C3F76 /* TourGuide.swift */; };
+		F2BBE8D42A34ABAC000C3F76 /* TourGuideViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2BBE8D32A34ABAC000C3F76 /* TourGuideViewModel.swift */; };
+		F2BBE8D62A34B028000C3F76 /* TGProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2BBE8D52A34B028000C3F76 /* TGProfile.swift */; };
+		F2BBE8D82A34B1BF000C3F76 /* TGAuthenticationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2BBE8D72A34B1BF000C3F76 /* TGAuthenticationView.swift */; };
+		F2BBE8DA2A35AA60000C3F76 /* logo.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2BBE8D92A35AA60000C3F76 /* logo.swift */; };
+		F2C9C8DA2A1B3F4C000CE6C5 /* ToursListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2C9C8D92A1B3F4C000CE6C5 /* ToursListView.swift */; };
+		F2DC4EF42A1DEF8900276E5B /* trail.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2DC4EF32A1DEF8900276E5B /* trail.swift */; };
+		F2DC4EF62A1DF35E00276E5B /* RadioButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2DC4EF52A1DF35E00276E5B /* RadioButton.swift */; };
+		F2FFDB0D2A0A435000D73581 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = F2FFDB0C2A0A435000D73581 /* GoogleService-Info.plist */; };
+		F2FFDB202A0A46A300D73581 /* Utilities.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2FFDB1F2A0A46A300D73581 /* Utilities.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		F204884C2A0A3FD1005892C9 /* BookYourGuide.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BookYourGuide.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F204884F2A0A3FD1005892C9 /* BookYourGuideApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookYourGuideApp.swift; sourceTree = "<group>"; };
+		F20488512A0A3FD1005892C9 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		F20488532A0A3FD3005892C9 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F20488562A0A3FD3005892C9 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		F204885D2A0A3FFD005892C9 /* AuthenticationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthenticationManager.swift; sourceTree = "<group>"; };
+		F204885F2A0A402E005892C9 /* AuthenticationWithAppleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthenticationWithAppleView.swift; sourceTree = "<group>"; };
+		F204A9F22A10D8BF0053C5C9 /* BookYourGuide.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = BookYourGuide.entitlements; sourceTree = "<group>"; };
+		F204A9F32A114ABA0053C5C9 /* Settings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Settings.swift; sourceTree = "<group>"; };
+		F204A9F62A114F840053C5C9 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		F204A9F82A1153BC0053C5C9 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		F204A9FA2A115EA50053C5C9 /* SignInAppleHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignInAppleHelper.swift; sourceTree = "<group>"; };
+		F204A9FE2A13727F0053C5C9 /* AddTour.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddTour.swift; sourceTree = "<group>"; };
+		F204AA012A1387C00053C5C9 /* Users.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Users.swift; sourceTree = "<group>"; };
+		F204AA042A14DEA90053C5C9 /* toursView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = toursView.swift; sourceTree = "<group>"; };
+		F235C6222A19EC6C00042861 /* TourDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TourDetailView.swift; sourceTree = "<group>"; };
+		F235C6242A1A81E700042861 /* MainPage2.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainPage2.swift; sourceTree = "<group>"; };
+		F267E2DD2A2DEB7200722E51 /* Mainpage1.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Mainpage1.swift; sourceTree = "<group>"; };
+		F267E2DF2A2E740D00722E51 /* UserViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserViewModel.swift; sourceTree = "<group>"; };
+		F272952F2A1CA0850041E740 /* User.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = User.swift; sourceTree = "<group>"; };
+		F2BBE8CB2A33E11E000C3F76 /* TourGuideRegistrationForm.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TourGuideRegistrationForm.swift; sourceTree = "<group>"; };
+		F2BBE8CD2A33E27C000C3F76 /* TourGuideProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TourGuideProfile.swift; sourceTree = "<group>"; };
+		F2BBE8CF2A34AB4D000C3F76 /* TourGuide.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TourGuide.swift; sourceTree = "<group>"; };
+		F2BBE8D32A34ABAC000C3F76 /* TourGuideViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TourGuideViewModel.swift; sourceTree = "<group>"; };
+		F2BBE8D52A34B028000C3F76 /* TGProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TGProfile.swift; sourceTree = "<group>"; };
+		F2BBE8D72A34B1BF000C3F76 /* TGAuthenticationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TGAuthenticationView.swift; sourceTree = "<group>"; };
+		F2BBE8D92A35AA60000C3F76 /* logo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = logo.swift; sourceTree = "<group>"; };
+		F2C9C8D92A1B3F4C000CE6C5 /* ToursListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToursListView.swift; sourceTree = "<group>"; };
+		F2DC4EF32A1DEF8900276E5B /* trail.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = trail.swift; sourceTree = "<group>"; };
+		F2DC4EF52A1DF35E00276E5B /* RadioButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RadioButton.swift; sourceTree = "<group>"; };
+		F2FFDB0C2A0A435000D73581 /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		F2FFDB1F2A0A46A300D73581 /* Utilities.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Utilities.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F20488492A0A3FD1005892C9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F23695FE2A1C85B9005F6FEB /* FirebaseDatabaseSwift in Frameworks */,
+				F23696042A1C85B9005F6FEB /* FirebaseFirestoreCombine-Community in Frameworks */,
+				F23695FA2A1C85B9005F6FEB /* FirebaseCrashlytics in Frameworks */,
+				F23696082A1C85E0005F6FEB /* FirebaseStorage in Frameworks */,
+				F23695F62A1C85B9005F6FEB /* FirebaseAuth in Frameworks */,
+				F23695FC2A1C85B9005F6FEB /* FirebaseDatabase in Frameworks */,
+				F23695F82A1C85B9005F6FEB /* FirebaseAuthCombine-Community in Frameworks */,
+				F23696002A1C85B9005F6FEB /* FirebaseDynamicLinks in Frameworks */,
+				F23696022A1C85B9005F6FEB /* FirebaseFirestore in Frameworks */,
+				F23696062A1C85B9005F6FEB /* FirebaseFirestoreSwift in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		F20488432A0A3FD1005892C9 = {
+			isa = PBXGroup;
+			children = (
+				F204884E2A0A3FD1005892C9 /* BookYourGuide */,
+				F204884D2A0A3FD1005892C9 /* Products */,
+				F2FFDB2B2A0AE85900D73581 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		F204884D2A0A3FD1005892C9 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F204884C2A0A3FD1005892C9 /* BookYourGuide.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F204884E2A0A3FD1005892C9 /* BookYourGuide */ = {
+			isa = PBXGroup;
+			children = (
+				F2BBE8D22A34AB82000C3F76 /* ViewModel */,
+				F204884F2A0A3FD1005892C9 /* BookYourGuideApp.swift */,
+				F2BBE8D92A35AA60000C3F76 /* logo.swift */,
+				F204AA032A14DE830053C5C9 /* Tour */,
+				F204AA002A1372910053C5C9 /* Views */,
+				F204A9F22A10D8BF0053C5C9 /* BookYourGuide.entitlements */,
+				F2FFDB0C2A0A435000D73581 /* GoogleService-Info.plist */,
+				F204A9F52A114F700053C5C9 /* Profile */,
+				F2FFDB232A0ADB2A00D73581 /* Models */,
+				F2FFDB2A2A0ADE6E00D73581 /* Utilities */,
+				F20488512A0A3FD1005892C9 /* ContentView.swift */,
+				F20488612A0A4044005892C9 /* Authentication */,
+				F20488532A0A3FD3005892C9 /* Assets.xcassets */,
+				F20488552A0A3FD3005892C9 /* Preview Content */,
+			);
+			path = BookYourGuide;
+			sourceTree = "<group>";
+		};
+		F20488552A0A3FD3005892C9 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				F20488562A0A3FD3005892C9 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		F20488612A0A4044005892C9 /* Authentication */ = {
+			isa = PBXGroup;
+			children = (
+				F204885D2A0A3FFD005892C9 /* AuthenticationManager.swift */,
+				F204885F2A0A402E005892C9 /* AuthenticationWithAppleView.swift */,
+				F2DC4EF32A1DEF8900276E5B /* trail.swift */,
+				F2DC4EF52A1DF35E00276E5B /* RadioButton.swift */,
+				F204A9FA2A115EA50053C5C9 /* SignInAppleHelper.swift */,
+				F204A9F32A114ABA0053C5C9 /* Settings.swift */,
+			);
+			path = Authentication;
+			sourceTree = "<group>";
+		};
+		F204A9F52A114F700053C5C9 /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				F204A9F62A114F840053C5C9 /* ProfileView.swift */,
+				F267E2DF2A2E740D00722E51 /* UserViewModel.swift */,
+				F2BBE8CB2A33E11E000C3F76 /* TourGuideRegistrationForm.swift */,
+				F2BBE8CD2A33E27C000C3F76 /* TourGuideProfile.swift */,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
+		F204AA002A1372910053C5C9 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				F204AA012A1387C00053C5C9 /* Users.swift */,
+				F272952F2A1CA0850041E740 /* User.swift */,
+				F204A9F82A1153BC0053C5C9 /* RootView.swift */,
+				F204A9FE2A13727F0053C5C9 /* AddTour.swift */,
+				F235C6242A1A81E700042861 /* MainPage2.swift */,
+				F2BBE8D52A34B028000C3F76 /* TGProfile.swift */,
+				F2BBE8D72A34B1BF000C3F76 /* TGAuthenticationView.swift */,
+				F267E2DD2A2DEB7200722E51 /* Mainpage1.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		F204AA032A14DE830053C5C9 /* Tour */ = {
+			isa = PBXGroup;
+			children = (
+				F204AA042A14DEA90053C5C9 /* toursView.swift */,
+				F2C9C8D92A1B3F4C000CE6C5 /* ToursListView.swift */,
+				F235C6222A19EC6C00042861 /* TourDetailView.swift */,
+			);
+			path = Tour;
+			sourceTree = "<group>";
+		};
+		F2BBE8D22A34AB82000C3F76 /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				F2BBE8D32A34ABAC000C3F76 /* TourGuideViewModel.swift */,
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
+		F2FFDB232A0ADB2A00D73581 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				F2BBE8CF2A34AB4D000C3F76 /* TourGuide.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		F2FFDB2A2A0ADE6E00D73581 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				F2FFDB1F2A0A46A300D73581 /* Utilities.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		F2FFDB2B2A0AE85900D73581 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F204884B2A0A3FD1005892C9 /* BookYourGuide */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F204885A2A0A3FD3005892C9 /* Build configuration list for PBXNativeTarget "BookYourGuide" */;
+			buildPhases = (
+				F20488482A0A3FD1005892C9 /* Sources */,
+				F20488492A0A3FD1005892C9 /* Frameworks */,
+				F204884A2A0A3FD1005892C9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BookYourGuide;
+			packageProductDependencies = (
+				F23695F52A1C85B9005F6FEB /* FirebaseAuth */,
+				F23695F72A1C85B9005F6FEB /* FirebaseAuthCombine-Community */,
+				F23695F92A1C85B9005F6FEB /* FirebaseCrashlytics */,
+				F23695FB2A1C85B9005F6FEB /* FirebaseDatabase */,
+				F23695FD2A1C85B9005F6FEB /* FirebaseDatabaseSwift */,
+				F23695FF2A1C85B9005F6FEB /* FirebaseDynamicLinks */,
+				F23696012A1C85B9005F6FEB /* FirebaseFirestore */,
+				F23696032A1C85B9005F6FEB /* FirebaseFirestoreCombine-Community */,
+				F23696052A1C85B9005F6FEB /* FirebaseFirestoreSwift */,
+				F23696072A1C85E0005F6FEB /* FirebaseStorage */,
+			);
+			productName = BookYourGuide;
+			productReference = F204884C2A0A3FD1005892C9 /* BookYourGuide.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F20488442A0A3FD1005892C9 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1420;
+				LastUpgradeCheck = 1420;
+				TargetAttributes = {
+					F204884B2A0A3FD1005892C9 = {
+						CreatedOnToolsVersion = 14.2;
+					};
+				};
+			};
+			buildConfigurationList = F20488472A0A3FD1005892C9 /* Build configuration list for PBXProject "BookYourGuide 3" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = F20488432A0A3FD1005892C9;
+			packageReferences = (
+				F23695F42A1C8590005F6FEB /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
+			productRefGroup = F204884D2A0A3FD1005892C9 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F204884B2A0A3FD1005892C9 /* BookYourGuide */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F204884A2A0A3FD1005892C9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F20488572A0A3FD3005892C9 /* Preview Assets.xcassets in Resources */,
+				F20488542A0A3FD3005892C9 /* Assets.xcassets in Resources */,
+				F2FFDB0D2A0A435000D73581 /* GoogleService-Info.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F20488482A0A3FD1005892C9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F204A9F92A1153BC0053C5C9 /* RootView.swift in Sources */,
+				F204A9F42A114ABA0053C5C9 /* Settings.swift in Sources */,
+				F2DC4EF42A1DEF8900276E5B /* trail.swift in Sources */,
+				F2C9C8DA2A1B3F4C000CE6C5 /* ToursListView.swift in Sources */,
+				F204A9FF2A13727F0053C5C9 /* AddTour.swift in Sources */,
+				F2BBE8D62A34B028000C3F76 /* TGProfile.swift in Sources */,
+				F2DC4EF62A1DF35E00276E5B /* RadioButton.swift in Sources */,
+				F2BBE8D02A34AB4D000C3F76 /* TourGuide.swift in Sources */,
+				F204AA052A14DEA90053C5C9 /* toursView.swift in Sources */,
+				F20488522A0A3FD1005892C9 /* ContentView.swift in Sources */,
+				F20488502A0A3FD1005892C9 /* BookYourGuideApp.swift in Sources */,
+				F27295302A1CA0850041E740 /* User.swift in Sources */,
+				F267E2DE2A2DEB7200722E51 /* Mainpage1.swift in Sources */,
+				F235C6252A1A81E700042861 /* MainPage2.swift in Sources */,
+				F204885E2A0A3FFD005892C9 /* AuthenticationManager.swift in Sources */,
+				F267E2E02A2E740D00722E51 /* UserViewModel.swift in Sources */,
+				F2BBE8D42A34ABAC000C3F76 /* TourGuideViewModel.swift in Sources */,
+				F2BBE8CC2A33E11E000C3F76 /* TourGuideRegistrationForm.swift in Sources */,
+				F2FFDB202A0A46A300D73581 /* Utilities.swift in Sources */,
+				F2BBE8CE2A33E27C000C3F76 /* TourGuideProfile.swift in Sources */,
+				F235C6232A19EC6C00042861 /* TourDetailView.swift in Sources */,
+				F2BBE8D82A34B1BF000C3F76 /* TGAuthenticationView.swift in Sources */,
+				F204AA022A1387C00053C5C9 /* Users.swift in Sources */,
+				F204A9F72A114F840053C5C9 /* ProfileView.swift in Sources */,
+				F2BBE8DA2A35AA60000C3F76 /* logo.swift in Sources */,
+				F20488602A0A402E005892C9 /* AuthenticationWithAppleView.swift in Sources */,
+				F204A9FB2A115EA50053C5C9 /* SignInAppleHelper.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		F20488582A0A3FD3005892C9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		F20488592A0A3FD3005892C9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		F204885B2A0A3FD3005892C9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = BookYourGuide/BookYourGuide.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"BookYourGuide/Preview Content\"";
+				DEVELOPMENT_TEAM = P2783M43VK;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Semira-Saeed.BookYourGuide";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F204885C2A0A3FD3005892C9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = BookYourGuide/BookYourGuide.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"BookYourGuide/Preview Content\"";
+				DEVELOPMENT_TEAM = P2783M43VK;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Semira-Saeed.BookYourGuide";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F20488472A0A3FD1005892C9 /* Build configuration list for PBXProject "BookYourGuide 3" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F20488582A0A3FD3005892C9 /* Debug */,
+				F20488592A0A3FD3005892C9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F204885A2A0A3FD3005892C9 /* Build configuration list for PBXNativeTarget "BookYourGuide" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F204885B2A0A3FD3005892C9 /* Debug */,
+				F204885C2A0A3FD3005892C9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		F23695F42A1C8590005F6FEB /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 10.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		F23695F52A1C85B9005F6FEB /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F23695F42A1C8590005F6FEB /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		F23695F72A1C85B9005F6FEB /* FirebaseAuthCombine-Community */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F23695F42A1C8590005F6FEB /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = "FirebaseAuthCombine-Community";
+		};
+		F23695F92A1C85B9005F6FEB /* FirebaseCrashlytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F23695F42A1C8590005F6FEB /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCrashlytics;
+		};
+		F23695FB2A1C85B9005F6FEB /* FirebaseDatabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F23695F42A1C8590005F6FEB /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseDatabase;
+		};
+		F23695FD2A1C85B9005F6FEB /* FirebaseDatabaseSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F23695F42A1C8590005F6FEB /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseDatabaseSwift;
+		};
+		F23695FF2A1C85B9005F6FEB /* FirebaseDynamicLinks */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F23695F42A1C8590005F6FEB /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseDynamicLinks;
+		};
+		F23696012A1C85B9005F6FEB /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F23695F42A1C8590005F6FEB /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		F23696032A1C85B9005F6FEB /* FirebaseFirestoreCombine-Community */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F23695F42A1C8590005F6FEB /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = "FirebaseFirestoreCombine-Community";
+		};
+		F23696052A1C85B9005F6FEB /* FirebaseFirestoreSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F23695F42A1C8590005F6FEB /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestoreSwift;
+		};
+		F23696072A1C85E0005F6FEB /* FirebaseStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F23695F42A1C8590005F6FEB /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseStorage;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = F20488442A0A3FD1005892C9 /* Project object */;
+}
